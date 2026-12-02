@@ -48,12 +48,12 @@ x install doctave
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-11 | 0 | 0 | 0 | 1 | 2 | 0 |
+| 30d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-12 | 0 | 0 | 0 | 1 | 2 | 0 |
 
 ## Release 资产
 
@@ -62,10 +62,6 @@ x install doctave
 | [doctave-0.4.2-x86_64-apple-darwin.tar.gz](https://github.com/Doctave/doctave/releases/download/0.4.2/doctave-0.4.2-x86_64-apple-darwin.tar.gz) | 3.4 MiB | `native/darwin/x64` |
 | [doctave-0.4.2-x86_64-pc-windows-msvc.zip](https://github.com/Doctave/doctave/releases/download/0.4.2/doctave-0.4.2-x86_64-pc-windows-msvc.zip) | 3.4 MiB | `native/win/x64` |
 | [doctave-0.4.2-x86_64-unknown-linux-musl.tar.gz](https://github.com/Doctave/doctave/releases/download/0.4.2/doctave-0.4.2-x86_64-unknown-linux-musl.tar.gz) | 3.8 MiB | `native/linux/x64/musl` |
-
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/doctave) 上共有 **6** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**0** 个 ⚠️ 使用旧版本。
 
 ## 改进这些数据
 
@@ -76,4 +72,4 @@ doctave 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:13:55Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T21:55:05Z._
